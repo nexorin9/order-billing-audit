@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>医嘱计费时空矛盾检测器</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <!-- 加载覆盖层 -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="spinner"></div>
+        <div class="loading-overlay-text">加载中，请稍候...</div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">医嘱计费时空矛盾检测器</h1>
+            <nav class="nav">
+                <a href="/" class="nav-item active">首页</a>
+                <a href="/report" class="nav-item">报告</a>
+                <a href="/compare" class="nav-item">历史对比</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- 数据概览 -->
+            <section class="section data-info">
+                <h2 class="section-title">数据概览</h2>
+                <div class="stats-grid" id="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">医嘱数量</div>
+                        <div class="stat-value" id="orders-count">-</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">计费记录</div>
+                        <div class="stat-value" id="charges-count">-</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">护理执行</div>
+                        <div class="stat-value" id="nursing-count">-</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">发现矛盾</div>
+                        <div class="stat-value highlight" id="conflicts-count">-</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 矛盾统计 -->
+            <section class="section conflict-stats">
+                <h2 class="section-title">矛盾类型分布</h2>
+                <div class="conflict-grid" id="conflict-grid">
+                    <div class="conflict-card" data-type="T1">
+                        <div class="conflict-type">T1</div>
+                        <div class="conflict-name">计费&lt;医嘱</div>
+                        <div class="conflict-count" id="t1-count">-</div>
+                        <div class="conflict-bar">
+                            <div class="bar-fill" id="t1-bar"></div>
+                        </div>
+                    </div>
+                    <div class="conflict-card" data-type="T2">
+                        <div class="conflict-type">T2</div>
+                        <div class="conflict-name">计费&lt;执行</div>
+                        <div class="conflict-count" id="t2-count">-</div>
+                        <div class="conflict-bar">
+                            <div class="bar-fill" id="t2-bar"></div>
+                        </div>
+                    </div>
+                    <div class="conflict-card" data-type="T3">
+                        <div class="conflict-type">T3</div>
+                        <div class="conflict-name">取消后计费</div>
+                        <div class="conflict-count" id="t3-count">-</div>
+                        <div class="conflict-bar">
+                            <div class="bar-fill" id="t3-bar"></div>
+                        </div>
+                    </div>
+                    <div class="conflict-card" data-type="T4">
+                        <div class="conflict-type">T4</div>
+                        <div class="conflict-name">24h重复</div>
+                        <div class="conflict-count" id="t4-count">-</div>
+                        <div class="conflict-bar">
+                            <div class="bar-fill" id="t4-bar"></div>
+                        </div>
+                    </div>
+                    <div class="conflict-card" data-type="T5">
+                        <div class="conflict-type">T5</div>
+                        <div class="conflict-name">项目不一致</div>
+                        <div class="conflict-count" id="t5-count">-</div>
+                        <div class="conflict-bar">
+                            <div class="bar-fill" id="t5-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 操作区 -->
+            <section class="section actions">
+                <button class="btn btn-primary btn-lg" id="btn-detect">
+                    <span class="btn-icon">&#8635;</span>
+                    开始检测
+                </button>
+                <button class="btn btn-secondary" id="btn-save">
+                    <span class="btn-icon">&#128190;</span>
+                    保存到历史
+                </button>
+                <button class="btn btn-secondary" id="btn-export">
+                    <span class="btn-icon">&#8681;</span>
+                    导出结果
+                </button>
+            </section>
+
+            <!-- 进度条 -->
+            <section class="section progress-section" id="progress-section" style="display: none;">
+                <div class="progress-wrapper">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <div class="progress-text" id="progress-text">检测中...</div>
+                </div>
+            </section>
+
+            <!-- 过滤器 -->
+            <section class="section filters">
+                <h2 class="section-title">矛盾记录列表</h2>
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label class="filter-label">科室</label>
+                        <select class="filter-select" id="filter-dept">
+                            <option value="">全部科室</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">矛盾类型</label>
+                        <select class="filter-select" id="filter-type">
+                            <option value="">全部类型</option>
+                            <option value="T1">T1 - 计费&lt;医嘱</option>
+                            <option value="T2">T2 - 计费&lt;执行</option>
+                            <option value="T3">T3 - 取消后计费</option>
+                            <option value="T4">T4 - 24h重复</option>
+                            <option value="T5">T5 - 项目不一致</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">可疑等级</label>
+                        <select class="filter-select" id="filter-severity">
+                            <option value="">全部等级</option>
+                            <option value="high">高危</option>
+                            <option value="medium">中危</option>
+                            <option value="low">低危</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">开始日期</label>
+                        <input type="date" class="filter-input" id="filter-start-date" placeholder="开始日期">
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">结束日期</label>
+                        <input type="date" class="filter-input" id="filter-end-date" placeholder="结束日期">
+                    </div>
+                    <button class="btn btn-small" id="btn-apply-filter">应用过滤</button>
+                    <button class="btn btn-small btn-outline" id="btn-reset-filter">重置</button>
+                </div>
+            </section>
+
+            <!-- Ledger 表格 -->
+            <section class="section ledger-section">
+                <div class="ledger-wrapper">
+                    <table class="ledger-table">
+                        <thead>
+                            <tr>
+                                <th class="col-seq">#</th>
+                                <th class="col-type">类型</th>
+                                <th class="col-desc">矛盾描述</th>
+                                <th class="col-severity">等级</th>
+                                <th class="col-patient">患者ID</th>
+                                <th class="col-dept">科室</th>
+                                <th class="col-time">计费时间</th>
+                                <th class="col-action">操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ledger-body">
+                            <tr class="empty-row">
+                                <td colspan="8" class="empty-message">
+                                    暂无矛盾记录，请先点击"开始检测"
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 分页 -->
+                <div class="pagination" id="pagination">
+                    <button class="page-btn" id="btn-prev" disabled>&laquo; 上一页</button>
+                    <span class="page-info" id="page-info">第 1 页，共 1 页</span>
+                    <button class="page-btn" id="btn-next" disabled>下一页 &raquo;</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>医嘱计费时空矛盾检测器 &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- 导出菜单 -->
+    <div class="dropdown-menu" id="export-menu" style="display: none;">
+        <div class="dropdown-item" data-format="csv">导出 CSV</div>
+        <div class="dropdown-item" data-format="json">导出 JSON</div>
+        <div class="dropdown-item" data-format="md">导出 Markdown</div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

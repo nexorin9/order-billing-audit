@@ -1,0 +1,54 @@
+# Git
+.git
+.gitignore
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+tests/
+tests/screenshots/
+
+# Logs
+logs/*.log
+
+# Data (挂载卷，容器内已创建)
+data/*.csv
+data/*.db
+
+# Output (挂载卷)
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+score.json
+*.sqlite
+*.md
+!README.md
+quality_report.md

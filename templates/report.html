@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>矛盾报告 - 医嘱计费时空矛盾检测器</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">医嘱计费时空矛盾检测器</h1>
+            <nav class="nav">
+                <a href="/" class="nav-item">首页</a>
+                <a href="/report" class="nav-item active">报告</a>
+                <a href="/compare" class="nav-item">历史对比</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="section">
+                <div class="report-header">
+                    <h2 class="section-title">矛盾汇总报告</h2>
+                    <div class="report-actions">
+                        <button class="btn btn-secondary" id="btn-refresh">
+                            <span class="btn-icon">&#8635;</span>
+                            刷新
+                        </button>
+                        <button class="btn btn-primary" id="btn-export-report">
+                            <span class="btn-icon">&#8681;</span>
+                            导出报告
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 报告类型选择 -->
+                <div class="report-tabs">
+                    <button class="tab-btn active" data-tab="summary">汇总统计</button>
+                    <button class="tab-btn" data-tab="dept">按科室</button>
+                    <button class="tab-btn" data-tab="time">按时段</button>
+                    <button class="tab-btn" data-tab="ledger">明细账本</button>
+                </div>
+
+                <!-- 汇总统计视图 -->
+                <div class="tab-content" id="tab-summary">
+                    <div class="summary-cards" id="summary-cards">
+                        <div class="summary-card">
+                            <div class="summary-icon">T1</div>
+                            <div class="summary-info">
+                                <div class="summary-title">计费&lt;医嘱</div>
+                                <div class="summary-count" id="summary-t1">0</div>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">T2</div>
+                            <div class="summary-info">
+                                <div class="summary-title">计费&lt;执行</div>
+                                <div class="summary-count" id="summary-t2">0</div>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">T3</div>
+                            <div class="summary-info">
+                                <div class="summary-title">取消后计费</div>
+                                <div class="summary-count" id="summary-t3">0</div>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">T4</div>
+                            <div class="summary-info">
+                                <div class="summary-title">24h重复</div>
+                                <div class="summary-count" id="summary-t4">0</div>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">T5</div>
+                            <div class="summary-info">
+                                <div class="summary-title">项目不一致</div>
+                                <div class="summary-count" id="summary-t5">0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="total-summary">
+                        <span class="total-label">矛盾总数：</span>
+                        <span class="total-value" id="summary-total">0</span>
+                    </div>
+                </div>
+
+                <!-- 按科室视图 -->
+                <div class="tab-content" id="tab-dept" style="display: none;">
+                    <div class="dept-chart" id="dept-chart">
+                        <!-- 科室柱状图 -->
+                    </div>
+                    <div class="dept-table">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>科室编码</th>
+                                    <th>科室名称</th>
+                                    <th>矛盾数量</th>
+                                    <th>占比</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dept-tbody">
+                                <tr class="empty-row">
+                                    <td colspan="4" class="empty-message">暂无数据</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 按时段视图 -->
+                <div class="tab-content" id="tab-time" style="display: none;">
+                    <div class="time-chart" id="time-chart">
+                        <!-- 时段分布图 -->
+                    </div>
+                    <div class="time-table">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>时段</th>
+                                    <th>矛盾数量</th>
+                                    <th>占比</th>
+                                </tr>
+                            </thead>
+                            <tbody id="time-tbody">
+                                <tr class="empty-row">
+                                    <td colspan="3" class="empty-message">暂无数据</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 明细账本视图 -->
+                <div class="tab-content" id="tab-ledger" style="display: none;">
+                    <div class="ledger-wrapper">
+                        <table class="ledger-table ledger-full">
+                            <thead>
+                                <tr>
+                                    <th class="col-seq">#</th>
+                                    <th class="col-type">类型</th>
+                                    <th class="col-desc">矛盾描述</th>
+                                    <th class="col-severity">等级</th>
+                                    <th class="col-patient">患者ID</th>
+                                    <th class="col-dept">科室</th>
+                                    <th class="col-time">计费时间</th>
+                                    <th class="col-action">操作</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ledger-body-report">
+                                <tr class="empty-row">
+                                    <td colspan="8" class="empty-message">暂无数据</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="pagination" id="report-pagination">
+                        <button class="page-btn" id="btn-prev-report" disabled>&laquo; 上一页</button>
+                        <span class="page-info" id="page-info-report">第 1 页，共 1 页</span>
+                        <button class="page-btn" id="btn-next-report" disabled>下一页 &raquo;</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>医嘱计费时空矛盾检测器 &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

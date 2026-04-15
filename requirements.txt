@@ -1,0 +1,6 @@
+pandas>=2.0.0
+click>=8.0.0
+flask>=3.0.0
+faker>=20.0.0
+flask-cors>=4.0.0
+pyyaml>=6.0

@@ -1,0 +1,56 @@
+# 医嘱计费时空矛盾检测器 - 配置文件示例
+# 复制此文件为 config.yaml 并根据需要修改
+
+detection:
+  # 启用的矛盾检测类型（可用的值: T1, T2, T3, T4, T5）
+  enabled_types:
+    - T1
+    - T2
+    - T3
+    - T4
+    - T5
+
+  # 时间窗口（小时），用于 T3（取消后24h内计费）和 T4（24h内重复计费）
+  time_window_hours: 24
+
+  # 检测结果缓存 TTL（分钟）
+  cache_ttl_minutes: 30
+
+departments:
+  # 科室白名单（为空表示全部科室都检测）
+  whitelist: []
+
+  # 科室黑名单（为空表示不排除任何科室）
+  blacklist: []
+
+severity:
+  T1: high
+  T2: high
+  T3: high
+  T4: medium
+  T5: medium
+
+thresholds:
+  T1: 0.10
+  T2: 0.10
+  T3: 0.05
+  T4: 0.08
+  T5: 0.07
+
+data_quality:
+  enabled: true
+  check_null_timestamps: true
+  check_cross_day_orders: true
+  check_multiple_visits: true
+  check_orphan_charges: true
+  check_time_inconsistency: true
+  cross_day_threshold_days: 30
+
+logging:
+  level: INFO
+  file: logs/audit.log
+
+web:
+  host: 127.0.0.1
+  port: 5000
+  debug: false

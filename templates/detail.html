@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>矛盾详情 - 医嘱计费时空矛盾检测器</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">医嘱计费时空矛盾检测器</h1>
+            <nav class="nav">
+                <a href="/" class="nav-item">首页</a>
+                <a href="/report" class="nav-item">报告</a>
+                <a href="/compare" class="nav-item">历史对比</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="section detail-section">
+                <div class="detail-header">
+                    <button class="btn btn-outline" id="btn-back" onclick="window.close()">
+                        &laquo; 返回
+                    </button>
+                    <h2 class="section-title">矛盾详情</h2>
+                </div>
+
+                <div class="detail-content" id="detail-content">
+                    <!-- 加载中 -->
+                    <div class="loading" id="loading">
+                        <div class="spinner"></div>
+                        <p>加载中...</p>
+                    </div>
+
+                    <!-- 矛盾基本信息 -->
+                    <div class="detail-card" id="detail-card" style="display: none;">
+                        <h3 class="card-title">基本信息</h3>
+                        <div class="detail-grid">
+                            <div class="detail-item">
+                                <label class="detail-label">矛盾类型</label>
+                                <span class="detail-value conflict-type-badge" id="detail-type">-</span>
+                            </div>
+                            <div class="detail-item">
+                                <label class="detail-label">可疑等级</label>
+                                <span class="detail-value severity-badge" id="detail-severity">-</span>
+                            </div>
+                            <div class="detail-item">
+                                <label class="detail-label">患者ID</label>
+                                <span class="detail-value" id="detail-patient">-</span>
+                            </div>
+                            <div class="detail-item">
+                                <label class="detail-label">住院次数</label>
+                                <span class="detail-value" id="detail-visit">-</span>
+                            </div>
+                            <div class="detail-item">
+                                <label class="detail-label">医嘱编号</label>
+                                <span class="detail-value" id="detail-order">-</span>
+                            </div>
+                            <div class="detail-item">
+                                <label class="detail-label">科室</label>
+                                <span class="detail-value" id="detail-dept">-</span>
+                            </div>
+                        </div>
+                        <div class="detail-item full-width">
+                            <label class="detail-label">矛盾描述</label>
+                            <p class="detail-value description" id="detail-description">-</p>
+                        </div>
+                    </div>
+
+                    <!-- 时间线 -->
+                    <div class="detail-card" id="timeline-card" style="display: none;">
+                        <h3 class="card-title">时间线</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot order-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-label">医嘱开立</div>
+                                    <div class="timeline-time" id="timeline-order">-</div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot nursing-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-label">护理执行</div>
+                                    <div class="timeline-time" id="timeline-nursing">-</div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot charge-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-label">计费时间</div>
+                                    <div class="timeline-time" id="timeline-charge">-</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-warning" id="timeline-warning" style="display: none;">
+                            <span class="warning-icon">&#9888;</span>
+                            <span id="timeline-warning-text"></span>
+                        </div>
+                    </div>
+
+                    <!-- 原始记录 -->
+                    <div class="detail-card" id="records-card" style="display: none;">
+                        <h3 class="card-title">原始记录</h3>
+                        <!-- 懒加载指示器 -->
+                        <div class="detail-loading" id="detail-loading">
+                            <div class="spinner"></div>
+                            <div class="detail-loading-text">加载原始记录...</div>
+                        </div>
+                        <div id="records-content">
+                            <div class="records-accordion">
+                                <div class="accordion-item">
+                                    <button class="accordion-header" data-target="order-record">
+                                        <span class="accordion-icon">&#9654;</span>
+                                        医嘱记录
+                                    </button>
+                                    <div class="accordion-content" id="order-record">
+                                        <pre class="record-json" id="order-json"></pre>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <button class="accordion-header" data-target="charge-record">
+                                        <span class="accordion-icon">&#9654;</span>
+                                        计费记录
+                                    </button>
+                                    <div class="accordion-content" id="charge-record">
+                                        <pre class="record-json" id="charge-json"></pre>
+                                    </div>
+                                </div>
+                                <div class="accordion-item" id="nursing-record-item" style="display: none;">
+                                    <button class="accordion-header" data-target="nursing-record">
+                                        <span class="accordion-icon">&#9654;</span>
+                                        护理执行记录
+                                    </button>
+                                    <div class="accordion-content" id="nursing-record">
+                                        <pre class="record-json" id="nursing-json"></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 操作 -->
+                    <div class="detail-card" id="actions-card" style="display: none;">
+                        <h3 class="card-title">处理操作</h3>
+                        <div class="action-form">
+                            <div class="form-group">
+                                <label class="form-label">处理状态</label>
+                                <select class="form-select" id="detail-status">
+                                    <option value="pending">待处理</option>
+                                    <option value="reviewing">核查中</option>
+                                    <option value="resolved">已解决</option>
+                                    <option value="false_positive">误报</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">备注</label>
+                                <textarea class="form-textarea" id="detail-notes" rows="3" placeholder="添加处理备注..."></textarea>
+                            </div>
+                            <button class="btn btn-primary" id="btn-save-detail">保存</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>医嘱计费时空矛盾检测器 &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

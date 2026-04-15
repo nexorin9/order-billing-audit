@@ -1,0 +1,74 @@
+# 医嘱计费时空矛盾检测器 - 配置文件
+# 配置文件路径: 项目根目录 config.yaml
+
+detection:
+  # 启用的矛盾检测类型（可用的值: T1, T2, T3, T4, T5）
+  # 设置为空列表 [] 将禁用所有矛盾检测
+  enabled_types:
+    - T1
+    - T2
+    - T3
+    - T4
+    - T5
+
+  # 时间窗口（小时），用于 T3（取消后24h内计费）和 T4（24h内重复计费）
+  time_window_hours: 24
+
+  # 检测结果缓存 TTL（分钟）
+  cache_ttl_minutes: 30
+
+departments:
+  # 科室白名单（为空表示全部科室都检测）
+  # 示例: ["D001", "D002"]
+  whitelist: []
+
+  # 科室黑名单（为空表示不排除任何科室）
+  # 示例: ["D010"]
+  blacklist: []
+
+severity:
+  # 各种矛盾类型的严重等级（high/medium/low）
+  T1: high
+  T2: high
+  T3: high
+  T4: medium
+  T5: medium
+
+thresholds:
+  # 矛盾比例阈值（超过该比例则告警，仅用于报告）
+  T1: 0.10
+  T2: 0.10
+  T3: 0.05
+  T4: 0.08
+  T5: 0.07
+
+data_quality:
+  # 是否启用数据质量检查
+  enabled: true
+
+  # 各数据质量检查项开关
+  check_null_timestamps: true       # 空值时间戳检测
+  check_cross_day_orders: true      # 跨天医嘱检测
+  check_multiple_visits: true       # 同一患者多次住院检测
+  check_orphan_charges: true        # 无关联医嘱计费检测
+  check_time_inconsistency: true    # 时间不合逻辑检测
+
+  # 跨天医嘱阈值（天），超过该天数的医嘱被认为可能失效
+  cross_day_threshold_days: 30
+
+logging:
+  # 日志级别 (DEBUG/INFO/WARNING/ERROR)
+  level: INFO
+
+  # 日志文件路径（相对于项目根目录）
+  file: logs/audit.log
+
+web:
+  # Web 服务监听地址
+  host: 127.0.0.1
+
+  # Web 服务监听端口
+  port: 5000
+
+  # 是否启用调试模式
+  debug: false

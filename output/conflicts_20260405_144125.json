@@ -1,0 +1,3073 @@
+[
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000001",
+    "visit_id": "V00000101",
+    "order_no": "O00000048",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-06 03:08:58",
+    "order_time": "2026-03-06 20:08:58",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000001",
+        "visit_id": "V00000101",
+        "order_no": "O00000048",
+        "item_code": "I014",
+        "item_name": "留置针护理",
+        "charge_time": "2026-03-06 03:08:58.924461",
+        "dept_code": "D006",
+        "operator_code": "OP034",
+        "status": "normal",
+        "order_time": "2026-03-06 20:08:58.924461"
+      },
+      "order": {
+        "order_no": "O00000048",
+        "order_time": "2026-03-06 20:08:58.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 3
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000010",
+    "visit_id": "V00001004",
+    "order_no": "O00000069",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-07 20:43:59",
+    "order_time": "2026-03-08 12:43:59",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000010",
+        "visit_id": "V00001004",
+        "order_no": "O00000069",
+        "item_code": "I006",
+        "item_name": "胸部X光片",
+        "charge_time": "2026-03-07 20:43:59.924461",
+        "dept_code": "D005",
+        "operator_code": "OP047",
+        "status": "normal",
+        "order_time": "2026-03-08 12:43:59.924461"
+      },
+      "order": {
+        "order_no": "O00000069",
+        "order_time": "2026-03-08 12:43:59.924461"
+      }
+    },
+    "dept_name": "骨科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 20
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000042",
+    "visit_id": "V00004204",
+    "order_no": "O00000042",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-08 00:00:25",
+    "order_time": "2026-03-09 13:00:25",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000042",
+        "visit_id": "V00004204",
+        "order_no": "O00000042",
+        "item_code": "I008",
+        "item_name": "CT检查",
+        "charge_time": "2026-03-08 00:00:25.924461",
+        "dept_code": "D001",
+        "operator_code": "OP039",
+        "status": "normal",
+        "order_time": "2026-03-09 13:00:25.924461"
+      },
+      "order": {
+        "order_no": "O00000042",
+        "order_time": "2026-03-09 13:00:25.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 0
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000074",
+    "visit_id": "V00007405",
+    "order_no": "O00000039",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-09 09:52:18",
+    "order_time": "2026-03-09 23:52:18",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000074",
+        "visit_id": "V00007405",
+        "order_no": "O00000039",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-09 09:52:18.924461",
+        "dept_code": "D006",
+        "operator_code": "OP021",
+        "status": "normal",
+        "order_time": "2026-03-09 23:52:18.924461"
+      },
+      "order": {
+        "order_no": "O00000039",
+        "order_time": "2026-03-09 23:52:18.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 9
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000051",
+    "visit_id": "V00005102",
+    "order_no": "O00000027",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-11 21:35:57",
+    "order_time": "2026-03-12 03:35:57",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000051",
+        "visit_id": "V00005102",
+        "order_no": "O00000027",
+        "item_code": "I018",
+        "item_name": "血压监测",
+        "charge_time": "2026-03-11 21:35:57.924461",
+        "dept_code": "D002",
+        "operator_code": "OP008",
+        "status": "normal",
+        "order_time": "2026-03-12 03:35:57.924461"
+      },
+      "order": {
+        "order_no": "O00000027",
+        "order_time": "2026-03-12 03:35:57.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 21
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000014",
+    "visit_id": "V00001404",
+    "order_no": "O00000092",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 00:16:38",
+    "order_time": "2026-03-13 15:16:38",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000014",
+        "visit_id": "V00001404",
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-12 00:16:38.924461",
+        "dept_code": "D004",
+        "operator_code": "OP005",
+        "status": "normal",
+        "order_time": "2026-03-13 15:16:38.924461"
+      },
+      "order": {
+        "order_no": "O00000092",
+        "order_time": "2026-03-13 15:16:38.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 0
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000037",
+    "visit_id": "V00003705",
+    "order_no": "O00000067",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 01:00:53",
+    "order_time": "2026-03-12 02:00:53",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000037",
+        "visit_id": "V00003705",
+        "order_no": "O00000067",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-12 01:00:53.924461",
+        "dept_code": "D006",
+        "operator_code": "OP044",
+        "status": "normal",
+        "order_time": "2026-03-12 02:00:53.924461"
+      },
+      "order": {
+        "order_no": "O00000067",
+        "order_time": "2026-03-12 02:00:53.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 1
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000048",
+    "visit_id": "V00004803",
+    "order_no": "O00000033",
+    "dept_code": "D007",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 05:06:56",
+    "order_time": "2026-03-12 18:06:56",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000048",
+        "visit_id": "V00004803",
+        "order_no": "O00000033",
+        "item_code": "I007",
+        "item_name": "腹部B超",
+        "charge_time": "2026-03-12 05:06:56.924461",
+        "dept_code": "D007",
+        "operator_code": "OP043",
+        "status": "normal",
+        "order_time": "2026-03-12 18:06:56.924461"
+      },
+      "order": {
+        "order_no": "O00000033",
+        "order_time": "2026-03-12 18:06:56.924461"
+      }
+    },
+    "dept_name": "心内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 5
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000078",
+    "visit_id": "V00007802",
+    "order_no": "O00000030",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 03:53:51",
+    "order_time": "2026-03-13 18:53:51",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000078",
+        "visit_id": "V00007802",
+        "order_no": "O00000030",
+        "item_code": "I011",
+        "item_name": "肌肉注射",
+        "charge_time": "2026-03-13 03:53:51.924461",
+        "dept_code": "D009",
+        "operator_code": "OP004",
+        "status": "normal",
+        "order_time": "2026-03-13 18:53:51.924461"
+      },
+      "order": {
+        "order_no": "O00000030",
+        "order_time": "2026-03-13 18:53:51.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 3
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000026",
+    "visit_id": "V00002604",
+    "order_no": "O00000092",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 04:16:38",
+    "order_time": "2026-03-13 15:16:38",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000026",
+        "visit_id": "V00002604",
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-13 04:16:38.924461",
+        "dept_code": "D004",
+        "operator_code": "OP015",
+        "status": "normal",
+        "order_time": "2026-03-13 15:16:38.924461"
+      },
+      "order": {
+        "order_no": "O00000092",
+        "order_time": "2026-03-13 15:16:38.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 4
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000004",
+    "visit_id": "V00000403",
+    "order_no": "O00000029",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 06:10:13",
+    "order_time": "2026-03-14 17:10:13",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000004",
+        "visit_id": "V00000403",
+        "order_no": "O00000029",
+        "item_code": "I019",
+        "item_name": "入院护理",
+        "charge_time": "2026-03-13 06:10:13.924461",
+        "dept_code": "D002",
+        "operator_code": "OP046",
+        "status": "normal",
+        "order_time": "2026-03-14 17:10:13.924461"
+      },
+      "order": {
+        "order_no": "O00000029",
+        "order_time": "2026-03-14 17:10:13.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 6
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000051",
+    "visit_id": "V00005102",
+    "order_no": "O00000092",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 13:16:38",
+    "order_time": "2026-03-13 15:16:38",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000051",
+        "visit_id": "V00005102",
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-13 13:16:38.924461",
+        "dept_code": "D004",
+        "operator_code": "OP034",
+        "status": "normal",
+        "order_time": "2026-03-13 15:16:38.924461"
+      },
+      "order": {
+        "order_no": "O00000092",
+        "order_time": "2026-03-13 15:16:38.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 13
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000019",
+    "visit_id": "V00001904",
+    "order_no": "O00000047",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 15:14:55",
+    "order_time": "2026-03-14 07:14:55",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000019",
+        "visit_id": "V00001904",
+        "order_no": "O00000047",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-13 15:14:55.924461",
+        "dept_code": "D009",
+        "operator_code": "OP001",
+        "status": "normal",
+        "order_time": "2026-03-14 07:14:55.924461"
+      },
+      "order": {
+        "order_no": "O00000047",
+        "order_time": "2026-03-14 07:14:55.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 15
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000092",
+    "visit_id": "V00009201",
+    "order_no": "O00000086",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-14 18:37:30",
+    "order_time": "2026-03-29 00:15:14",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000092",
+        "visit_id": "V00009201",
+        "order_no": "O00000086",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-14 18:37:30.924461",
+        "dept_code": "D004",
+        "operator_code": "OP048",
+        "status": "normal",
+        "order_time": "2026-03-29 00:15:14.924461"
+      },
+      "order": {
+        "order_no": "O00000086",
+        "order_time": "2026-03-29 00:15:14.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 18
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000069",
+    "visit_id": "V00006905",
+    "order_no": "O00000026",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-17 01:15:23",
+    "order_time": "2026-03-17 04:15:23",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000069",
+        "visit_id": "V00006905",
+        "order_no": "O00000026",
+        "item_code": "I006",
+        "item_name": "胸部X光片",
+        "charge_time": "2026-03-17 01:15:23.924461",
+        "dept_code": "D001",
+        "operator_code": "OP011",
+        "status": "normal",
+        "order_time": "2026-03-17 04:15:23.924461"
+      },
+      "order": {
+        "order_no": "O00000026",
+        "order_time": "2026-03-17 04:15:23.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 1
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000041",
+    "visit_id": "V00004101",
+    "order_no": "O00000078",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-18 11:27:16",
+    "order_time": "2026-03-19 11:27:16",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000041",
+        "visit_id": "V00004101",
+        "order_no": "O00000078",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-18 11:27:16.924461",
+        "dept_code": "D004",
+        "operator_code": "OP044",
+        "status": "normal",
+        "order_time": "2026-03-19 11:27:16.924461"
+      },
+      "order": {
+        "order_no": "O00000078",
+        "order_time": "2026-03-19 11:27:16.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 11
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000012",
+    "visit_id": "V00001203",
+    "order_no": "O00000012",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-18 23:56:02",
+    "order_time": "2026-03-19 07:56:02",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000012",
+        "visit_id": "V00001203",
+        "order_no": "O00000012",
+        "item_code": "I014",
+        "item_name": "留置针护理",
+        "charge_time": "2026-03-18 23:56:02.924461",
+        "dept_code": "D006",
+        "operator_code": "OP001",
+        "status": "normal",
+        "order_time": "2026-03-19 07:56:02.924461"
+      },
+      "order": {
+        "order_no": "O00000012",
+        "order_time": "2026-03-19 07:56:02.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 23
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000015",
+    "visit_id": "V00001504",
+    "order_no": "O00000098",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-20 08:20:27",
+    "order_time": "2026-03-21 04:20:27",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000015",
+        "visit_id": "V00001504",
+        "order_no": "O00000098",
+        "item_code": "I020",
+        "item_name": "出院指导",
+        "charge_time": "2026-03-20 08:20:27.924461",
+        "dept_code": "D009",
+        "operator_code": "OP010",
+        "status": "normal",
+        "order_time": "2026-03-21 04:20:27.924461"
+      },
+      "order": {
+        "order_no": "O00000098",
+        "order_time": "2026-03-21 04:20:27.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 8
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000052",
+    "visit_id": "V00005201",
+    "order_no": "O00000022",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-20 17:19:46",
+    "order_time": "2026-03-21 03:19:46",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000052",
+        "visit_id": "V00005201",
+        "order_no": "O00000022",
+        "item_code": "I005",
+        "item_name": "心电图",
+        "charge_time": "2026-03-20 17:19:46.924461",
+        "dept_code": "D009",
+        "operator_code": "OP040",
+        "status": "normal",
+        "order_time": "2026-03-21 03:19:46.924461"
+      },
+      "order": {
+        "order_no": "O00000022",
+        "order_time": "2026-03-21 03:19:46.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 17
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000059",
+    "visit_id": "V00005902",
+    "order_no": "O00000044",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-24 07:15:53",
+    "order_time": "2026-03-24 20:15:53",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000059",
+        "visit_id": "V00005902",
+        "order_no": "O00000044",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-24 07:15:53.924461",
+        "dept_code": "D004",
+        "operator_code": "OP029",
+        "status": "normal",
+        "order_time": "2026-03-24 20:15:53.924461"
+      },
+      "order": {
+        "order_no": "O00000044",
+        "order_time": "2026-03-24 20:15:53.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 7
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000008",
+    "visit_id": "V00000802",
+    "order_no": "O00000044",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-24 08:15:53",
+    "order_time": "2026-03-24 20:15:53",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000008",
+        "visit_id": "V00000802",
+        "order_no": "O00000044",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-24 08:15:53.924461",
+        "dept_code": "D004",
+        "operator_code": "OP001",
+        "status": "normal",
+        "order_time": "2026-03-24 20:15:53.924461"
+      },
+      "order": {
+        "order_no": "O00000044",
+        "order_time": "2026-03-24 20:15:53.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 8
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000014",
+    "visit_id": "V00001405",
+    "order_no": "O00000081",
+    "dept_code": "D003",
+    "doctor_code": null,
+    "charge_time": "2026-03-27 13:24:21",
+    "order_time": "2026-03-28 09:24:21",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000014",
+        "visit_id": "V00001405",
+        "order_no": "O00000081",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-27 13:24:21.924461",
+        "dept_code": "D003",
+        "operator_code": "OP033",
+        "status": "normal",
+        "order_time": "2026-03-28 09:24:21.924461"
+      },
+      "order": {
+        "order_no": "O00000081",
+        "order_time": "2026-03-28 09:24:21.924461"
+      }
+    },
+    "dept_name": "儿科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 13
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000003",
+    "visit_id": "V00000305",
+    "order_no": "O00000086",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-27 14:15:14",
+    "order_time": "2026-03-29 00:15:14",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000003",
+        "visit_id": "V00000305",
+        "order_no": "O00000086",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-27 14:15:14.924461",
+        "dept_code": "D004",
+        "operator_code": "OP025",
+        "status": "normal",
+        "order_time": "2026-03-29 00:15:14.924461"
+      },
+      "order": {
+        "order_no": "O00000086",
+        "order_time": "2026-03-29 00:15:14.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 14
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000054",
+    "visit_id": "V00005405",
+    "order_no": "O00000006",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-27 22:21:03",
+    "order_time": "2026-03-28 05:21:03",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000054",
+        "visit_id": "V00005405",
+        "order_no": "O00000006",
+        "item_code": "I004",
+        "item_name": "凝血功能检查",
+        "charge_time": "2026-03-27 22:21:03.924461",
+        "dept_code": "D005",
+        "operator_code": "OP001",
+        "status": "normal",
+        "order_time": "2026-03-28 05:21:03.924461"
+      },
+      "order": {
+        "order_no": "O00000006",
+        "order_time": "2026-03-28 05:21:03.924461"
+      }
+    },
+    "dept_name": "骨科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 22
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000026",
+    "visit_id": "V00002605",
+    "order_no": "O00000009",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-29 22:13:44",
+    "order_time": "2026-03-30 17:13:44",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000026",
+        "visit_id": "V00002605",
+        "order_no": "O00000009",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-29 22:13:44.924461",
+        "dept_code": "D002",
+        "operator_code": "OP041",
+        "status": "normal",
+        "order_time": "2026-03-30 17:13:44.924461"
+      },
+      "order": {
+        "order_no": "O00000009",
+        "order_time": "2026-03-30 17:13:44.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 22
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000013",
+    "visit_id": "V00001302",
+    "order_no": "O00000009",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-30 02:13:44",
+    "order_time": "2026-03-30 17:13:44",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000013",
+        "visit_id": "V00001302",
+        "order_no": "O00000009",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-30 02:13:44.924461",
+        "dept_code": "D002",
+        "operator_code": "OP006",
+        "status": "normal",
+        "order_time": "2026-03-30 17:13:44.924461"
+      },
+      "order": {
+        "order_no": "O00000009",
+        "order_time": "2026-03-30 17:13:44.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 2
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000013",
+    "visit_id": "V00001305",
+    "order_no": "O00000037",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-04-01 09:01:24",
+    "order_time": "2026-04-01 14:01:24",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000013",
+        "visit_id": "V00001305",
+        "order_no": "O00000037",
+        "item_code": "I011",
+        "item_name": "肌肉注射",
+        "charge_time": "2026-04-01 09:01:24.924461",
+        "dept_code": "D002",
+        "operator_code": "OP036",
+        "status": "normal",
+        "order_time": "2026-04-01 14:01:24.924461"
+      },
+      "order": {
+        "order_no": "O00000037",
+        "order_time": "2026-04-01 14:01:24.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 9
+  },
+  {
+    "conflict_type": "T1",
+    "description": "计费时间早于医嘱开立时间",
+    "severity": "high",
+    "patient_id": "P000040",
+    "visit_id": "V00004002",
+    "order_no": "O00000056",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-04-03 22:23:38",
+    "order_time": "2026-04-04 08:23:38",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000040",
+        "visit_id": "V00004002",
+        "order_no": "O00000056",
+        "item_code": "I008",
+        "item_name": "CT检查",
+        "charge_time": "2026-04-03 22:23:38.924461",
+        "dept_code": "D006",
+        "operator_code": "OP029",
+        "status": "normal",
+        "order_time": "2026-04-04 08:23:38.924461"
+      },
+      "order": {
+        "order_no": "O00000056",
+        "order_time": "2026-04-04 08:23:38.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 22
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000010",
+    "visit_id": "V00001004",
+    "order_no": "O00000069",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-07 20:43:59",
+    "order_time": null,
+    "execute_time": "2026-03-09 04:43:59",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000010",
+        "visit_id": "V00001004",
+        "order_no": "O00000069",
+        "item_code": "I006",
+        "item_name": "胸部X光片",
+        "charge_time": "2026-03-07 20:43:59.924461",
+        "dept_code": "D005",
+        "operator_code": "OP047",
+        "status": "normal",
+        "execute_time": "2026-03-09 04:43:59.924461"
+      },
+      "nursing": {
+        "order_no": "O00000069",
+        "item_code": "I006",
+        "execute_time": "2026-03-09 04:43:59.924461"
+      }
+    },
+    "dept_name": "骨科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 20
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000042",
+    "visit_id": "V00004204",
+    "order_no": "O00000042",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-08 00:00:25",
+    "order_time": null,
+    "execute_time": "2026-03-10 17:00:25",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000042",
+        "visit_id": "V00004204",
+        "order_no": "O00000042",
+        "item_code": "I008",
+        "item_name": "CT检查",
+        "charge_time": "2026-03-08 00:00:25.924461",
+        "dept_code": "D001",
+        "operator_code": "OP039",
+        "status": "normal",
+        "execute_time": "2026-03-10 17:00:25.924461"
+      },
+      "nursing": {
+        "order_no": "O00000042",
+        "item_code": "I008",
+        "execute_time": "2026-03-10 17:00:25.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 0
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000074",
+    "visit_id": "V00007405",
+    "order_no": "O00000039",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-09 09:52:18",
+    "order_time": null,
+    "execute_time": "2026-03-11 02:52:18",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000074",
+        "visit_id": "V00007405",
+        "order_no": "O00000039",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-09 09:52:18.924461",
+        "dept_code": "D006",
+        "operator_code": "OP021",
+        "status": "normal",
+        "execute_time": "2026-03-11 02:52:18.924461"
+      },
+      "nursing": {
+        "order_no": "O00000039",
+        "item_code": "I013",
+        "execute_time": "2026-03-11 02:52:18.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 9
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000035",
+    "visit_id": "V00003501",
+    "order_no": "O00000083",
+    "dept_code": "D010",
+    "doctor_code": null,
+    "charge_time": "2026-03-10 18:20:14",
+    "order_time": null,
+    "execute_time": "2026-03-11 14:20:14",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000035",
+        "visit_id": "V00003501",
+        "order_no": "O00000083",
+        "item_code": "I005",
+        "item_name": "心电图",
+        "charge_time": "2026-03-10 18:20:14.924461",
+        "dept_code": "D010",
+        "operator_code": "OP046",
+        "status": "normal",
+        "execute_time": "2026-03-11 14:20:14.924461"
+      },
+      "nursing": {
+        "order_no": "O00000083",
+        "item_code": "I005",
+        "execute_time": "2026-03-11 14:20:14.924461"
+      }
+    },
+    "dept_name": "ICU",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 18
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000014",
+    "visit_id": "V00001404",
+    "order_no": "O00000092",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 00:16:38",
+    "order_time": null,
+    "execute_time": "2026-03-13 20:16:38",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000014",
+        "visit_id": "V00001404",
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-12 00:16:38.924461",
+        "dept_code": "D004",
+        "operator_code": "OP005",
+        "status": "normal",
+        "execute_time": "2026-03-13 20:16:38.924461"
+      },
+      "nursing": {
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "execute_time": "2026-03-13 20:16:38.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 0
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000037",
+    "visit_id": "V00003705",
+    "order_no": "O00000067",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 01:00:53",
+    "order_time": null,
+    "execute_time": "2026-03-12 14:00:53",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000037",
+        "visit_id": "V00003705",
+        "order_no": "O00000067",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-12 01:00:53.924461",
+        "dept_code": "D006",
+        "operator_code": "OP044",
+        "status": "normal",
+        "execute_time": "2026-03-12 14:00:53.924461"
+      },
+      "nursing": {
+        "order_no": "O00000067",
+        "item_code": "I001",
+        "execute_time": "2026-03-12 14:00:53.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 1
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000048",
+    "visit_id": "V00004803",
+    "order_no": "O00000033",
+    "dept_code": "D007",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 05:06:56",
+    "order_time": null,
+    "execute_time": "2026-03-13 23:06:56",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000048",
+        "visit_id": "V00004803",
+        "order_no": "O00000033",
+        "item_code": "I007",
+        "item_name": "腹部B超",
+        "charge_time": "2026-03-12 05:06:56.924461",
+        "dept_code": "D007",
+        "operator_code": "OP043",
+        "status": "normal",
+        "execute_time": "2026-03-13 23:06:56.924461"
+      },
+      "nursing": {
+        "order_no": "O00000033",
+        "item_code": "I007",
+        "execute_time": "2026-03-13 23:06:56.924461"
+      }
+    },
+    "dept_name": "心内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 5
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000078",
+    "visit_id": "V00007802",
+    "order_no": "O00000030",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 03:53:51",
+    "order_time": null,
+    "execute_time": "2026-03-14 12:53:51",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000078",
+        "visit_id": "V00007802",
+        "order_no": "O00000030",
+        "item_code": "I011",
+        "item_name": "肌肉注射",
+        "charge_time": "2026-03-13 03:53:51.924461",
+        "dept_code": "D009",
+        "operator_code": "OP004",
+        "status": "normal",
+        "execute_time": "2026-03-14 12:53:51.924461"
+      },
+      "nursing": {
+        "order_no": "O00000030",
+        "item_code": "I011",
+        "execute_time": "2026-03-14 12:53:51.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 3
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000026",
+    "visit_id": "V00002604",
+    "order_no": "O00000092",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 04:16:38",
+    "order_time": null,
+    "execute_time": "2026-03-13 20:16:38",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000026",
+        "visit_id": "V00002604",
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-13 04:16:38.924461",
+        "dept_code": "D004",
+        "operator_code": "OP015",
+        "status": "normal",
+        "execute_time": "2026-03-13 20:16:38.924461"
+      },
+      "nursing": {
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "execute_time": "2026-03-13 20:16:38.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 4
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000004",
+    "visit_id": "V00000403",
+    "order_no": "O00000029",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 06:10:13",
+    "order_time": null,
+    "execute_time": "2026-03-14 20:10:13",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000004",
+        "visit_id": "V00000403",
+        "order_no": "O00000029",
+        "item_code": "I019",
+        "item_name": "入院护理",
+        "charge_time": "2026-03-13 06:10:13.924461",
+        "dept_code": "D002",
+        "operator_code": "OP046",
+        "status": "normal",
+        "execute_time": "2026-03-14 20:10:13.924461"
+      },
+      "nursing": {
+        "order_no": "O00000029",
+        "item_code": "I019",
+        "execute_time": "2026-03-14 20:10:13.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 6
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000051",
+    "visit_id": "V00005102",
+    "order_no": "O00000092",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 13:16:38",
+    "order_time": null,
+    "execute_time": "2026-03-13 20:16:38",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000051",
+        "visit_id": "V00005102",
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-13 13:16:38.924461",
+        "dept_code": "D004",
+        "operator_code": "OP034",
+        "status": "normal",
+        "execute_time": "2026-03-13 20:16:38.924461"
+      },
+      "nursing": {
+        "order_no": "O00000092",
+        "item_code": "I002",
+        "execute_time": "2026-03-13 20:16:38.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 13
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000019",
+    "visit_id": "V00001904",
+    "order_no": "O00000047",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 15:14:55",
+    "order_time": null,
+    "execute_time": "2026-03-14 18:14:55",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000019",
+        "visit_id": "V00001904",
+        "order_no": "O00000047",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-13 15:14:55.924461",
+        "dept_code": "D009",
+        "operator_code": "OP001",
+        "status": "normal",
+        "execute_time": "2026-03-14 18:14:55.924461"
+      },
+      "nursing": {
+        "order_no": "O00000047",
+        "item_code": "I001",
+        "execute_time": "2026-03-14 18:14:55.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 15
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000012",
+    "visit_id": "V00001201",
+    "order_no": "O00000030",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-14 07:53:51",
+    "order_time": null,
+    "execute_time": "2026-03-14 12:53:51",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000012",
+        "visit_id": "V00001201",
+        "order_no": "O00000030",
+        "item_code": "I011",
+        "item_name": "肌肉注射",
+        "charge_time": "2026-03-14 07:53:51.924461",
+        "dept_code": "D009",
+        "operator_code": "OP043",
+        "status": "normal",
+        "execute_time": "2026-03-14 12:53:51.924461"
+      },
+      "nursing": {
+        "order_no": "O00000030",
+        "item_code": "I011",
+        "execute_time": "2026-03-14 12:53:51.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 7
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000068",
+    "visit_id": "V00006804",
+    "order_no": "O00000047",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-14 08:14:55",
+    "order_time": null,
+    "execute_time": "2026-03-14 18:14:55",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000068",
+        "visit_id": "V00006804",
+        "order_no": "O00000047",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-14 08:14:55.924461",
+        "dept_code": "D009",
+        "operator_code": "OP016",
+        "status": "normal",
+        "execute_time": "2026-03-14 18:14:55.924461"
+      },
+      "nursing": {
+        "order_no": "O00000047",
+        "item_code": "I001",
+        "execute_time": "2026-03-14 18:14:55.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "周末",
+    "charge_hour": 8
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000092",
+    "visit_id": "V00009201",
+    "order_no": "O00000086",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-14 18:37:30",
+    "order_time": null,
+    "execute_time": "2026-03-29 02:15:14",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000092",
+        "visit_id": "V00009201",
+        "order_no": "O00000086",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-14 18:37:30.924461",
+        "dept_code": "D004",
+        "operator_code": "OP048",
+        "status": "normal",
+        "execute_time": "2026-03-29 02:15:14.924461"
+      },
+      "nursing": {
+        "order_no": "O00000086",
+        "item_code": "I001",
+        "execute_time": "2026-03-29 02:15:14.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 18
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000069",
+    "visit_id": "V00006905",
+    "order_no": "O00000026",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-17 01:15:23",
+    "order_time": null,
+    "execute_time": "2026-03-17 06:15:23",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000069",
+        "visit_id": "V00006905",
+        "order_no": "O00000026",
+        "item_code": "I006",
+        "item_name": "胸部X光片",
+        "charge_time": "2026-03-17 01:15:23.924461",
+        "dept_code": "D001",
+        "operator_code": "OP011",
+        "status": "normal",
+        "execute_time": "2026-03-17 06:15:23.924461"
+      },
+      "nursing": {
+        "order_no": "O00000026",
+        "item_code": "I006",
+        "execute_time": "2026-03-17 06:15:23.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 1
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000100",
+    "visit_id": "V00010005",
+    "order_no": "O00000055",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-19 16:38:12",
+    "order_time": null,
+    "execute_time": "2026-03-20 12:38:12",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000100",
+        "visit_id": "V00010005",
+        "order_no": "O00000055",
+        "item_code": "I009",
+        "item_name": "MRI检查",
+        "charge_time": "2026-03-19 16:38:12.924461",
+        "dept_code": "D005",
+        "operator_code": "OP008",
+        "status": "normal",
+        "execute_time": "2026-03-20 12:38:12.924461"
+      },
+      "nursing": {
+        "order_no": "O00000055",
+        "item_code": "I009",
+        "execute_time": "2026-03-20 12:38:12.924461"
+      }
+    },
+    "dept_name": "骨科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 16
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000015",
+    "visit_id": "V00001504",
+    "order_no": "O00000098",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-20 08:20:27",
+    "order_time": null,
+    "execute_time": "2026-03-21 16:20:27",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000015",
+        "visit_id": "V00001504",
+        "order_no": "O00000098",
+        "item_code": "I020",
+        "item_name": "出院指导",
+        "charge_time": "2026-03-20 08:20:27.924461",
+        "dept_code": "D009",
+        "operator_code": "OP010",
+        "status": "normal",
+        "execute_time": "2026-03-21 16:20:27.924461"
+      },
+      "nursing": {
+        "order_no": "O00000098",
+        "item_code": "I020",
+        "execute_time": "2026-03-21 16:20:27.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 8
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000052",
+    "visit_id": "V00005201",
+    "order_no": "O00000022",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-20 17:19:46",
+    "order_time": null,
+    "execute_time": "2026-03-21 20:19:46",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000052",
+        "visit_id": "V00005201",
+        "order_no": "O00000022",
+        "item_code": "I005",
+        "item_name": "心电图",
+        "charge_time": "2026-03-20 17:19:46.924461",
+        "dept_code": "D009",
+        "operator_code": "OP040",
+        "status": "normal",
+        "execute_time": "2026-03-21 20:19:46.924461"
+      },
+      "nursing": {
+        "order_no": "O00000022",
+        "item_code": "I005",
+        "execute_time": "2026-03-21 20:19:46.924461"
+      }
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 17
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000054",
+    "visit_id": "V00005401",
+    "order_no": "O00000017",
+    "dept_code": "D010",
+    "doctor_code": null,
+    "charge_time": "2026-03-21 15:21:00",
+    "order_time": null,
+    "execute_time": "2026-03-22 15:21:00",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000054",
+        "visit_id": "V00005401",
+        "order_no": "O00000017",
+        "item_code": "I017",
+        "item_name": "血糖监测",
+        "charge_time": "2026-03-21 15:21:00.924461",
+        "dept_code": "D010",
+        "operator_code": "OP041",
+        "status": "normal",
+        "execute_time": "2026-03-22 15:21:00.924461"
+      },
+      "nursing": {
+        "order_no": "O00000017",
+        "item_code": "I017",
+        "execute_time": "2026-03-22 15:21:00.924461"
+      }
+    },
+    "dept_name": "ICU",
+    "shift": "白班",
+    "is_weekend": "周末",
+    "charge_hour": 15
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000059",
+    "visit_id": "V00005902",
+    "order_no": "O00000044",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-24 07:15:53",
+    "order_time": null,
+    "execute_time": "2026-03-25 05:15:53",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000059",
+        "visit_id": "V00005902",
+        "order_no": "O00000044",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-24 07:15:53.924461",
+        "dept_code": "D004",
+        "operator_code": "OP029",
+        "status": "normal",
+        "execute_time": "2026-03-25 05:15:53.924461"
+      },
+      "nursing": {
+        "order_no": "O00000044",
+        "item_code": "I013",
+        "execute_time": "2026-03-25 05:15:53.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 7
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000008",
+    "visit_id": "V00000802",
+    "order_no": "O00000044",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-24 08:15:53",
+    "order_time": null,
+    "execute_time": "2026-03-25 05:15:53",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000008",
+        "visit_id": "V00000802",
+        "order_no": "O00000044",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-24 08:15:53.924461",
+        "dept_code": "D004",
+        "operator_code": "OP001",
+        "status": "normal",
+        "execute_time": "2026-03-25 05:15:53.924461"
+      },
+      "nursing": {
+        "order_no": "O00000044",
+        "item_code": "I013",
+        "execute_time": "2026-03-25 05:15:53.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 8
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000026",
+    "visit_id": "V00002602",
+    "order_no": "O00000043",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-24 17:56:50",
+    "order_time": null,
+    "execute_time": "2026-03-25 23:56:50",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000026",
+        "visit_id": "V00002602",
+        "order_no": "O00000043",
+        "item_code": "I003",
+        "item_name": "生化全套",
+        "charge_time": "2026-03-24 17:56:50.924461",
+        "dept_code": "D005",
+        "operator_code": "OP045",
+        "status": "normal",
+        "execute_time": "2026-03-25 23:56:50.924461"
+      },
+      "nursing": {
+        "order_no": "O00000043",
+        "item_code": "I003",
+        "execute_time": "2026-03-25 23:56:50.924461"
+      }
+    },
+    "dept_name": "骨科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 17
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000003",
+    "visit_id": "V00000305",
+    "order_no": "O00000086",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-27 14:15:14",
+    "order_time": null,
+    "execute_time": "2026-03-29 02:15:14",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000003",
+        "visit_id": "V00000305",
+        "order_no": "O00000086",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-27 14:15:14.924461",
+        "dept_code": "D004",
+        "operator_code": "OP025",
+        "status": "normal",
+        "execute_time": "2026-03-29 02:15:14.924461"
+      },
+      "nursing": {
+        "order_no": "O00000086",
+        "item_code": "I001",
+        "execute_time": "2026-03-29 02:15:14.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 14
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000026",
+    "visit_id": "V00002605",
+    "order_no": "O00000009",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-29 22:13:44",
+    "order_time": null,
+    "execute_time": "2026-03-31 22:13:44",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000026",
+        "visit_id": "V00002605",
+        "order_no": "O00000009",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-29 22:13:44.924461",
+        "dept_code": "D002",
+        "operator_code": "OP041",
+        "status": "normal",
+        "execute_time": "2026-03-31 22:13:44.924461"
+      },
+      "nursing": {
+        "order_no": "O00000009",
+        "item_code": "I013",
+        "execute_time": "2026-03-31 22:13:44.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 22
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000013",
+    "visit_id": "V00001302",
+    "order_no": "O00000009",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-30 02:13:44",
+    "order_time": null,
+    "execute_time": "2026-03-31 22:13:44",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000013",
+        "visit_id": "V00001302",
+        "order_no": "O00000009",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-30 02:13:44.924461",
+        "dept_code": "D002",
+        "operator_code": "OP006",
+        "status": "normal",
+        "execute_time": "2026-03-31 22:13:44.924461"
+      },
+      "nursing": {
+        "order_no": "O00000009",
+        "item_code": "I013",
+        "execute_time": "2026-03-31 22:13:44.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 2
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000040",
+    "visit_id": "V00004002",
+    "order_no": "O00000056",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-04-03 22:23:38",
+    "order_time": null,
+    "execute_time": "2026-04-04 10:23:38",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000040",
+        "visit_id": "V00004002",
+        "order_no": "O00000056",
+        "item_code": "I008",
+        "item_name": "CT检查",
+        "charge_time": "2026-04-03 22:23:38.924461",
+        "dept_code": "D006",
+        "operator_code": "OP029",
+        "status": "normal",
+        "execute_time": "2026-04-04 10:23:38.924461"
+      },
+      "nursing": {
+        "order_no": "O00000056",
+        "item_code": "I008",
+        "execute_time": "2026-04-04 10:23:38.924461"
+      }
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 22
+  },
+  {
+    "conflict_type": "T2",
+    "description": "计费时间早于护理执行时间",
+    "severity": "high",
+    "patient_id": "P000014",
+    "visit_id": "V00001405",
+    "order_no": "O00000096",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-04-06 04:34:30",
+    "order_time": null,
+    "execute_time": "2026-04-07 02:34:30",
+    "related_records": {
+      "charge": {
+        "patient_id": "P000014",
+        "visit_id": "V00001405",
+        "order_no": "O00000096",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-04-06 04:34:30.924461",
+        "dept_code": "D001",
+        "operator_code": "OP044",
+        "status": "normal",
+        "execute_time": "2026-04-07 02:34:30.924461"
+      },
+      "nursing": {
+        "order_no": "O00000096",
+        "item_code": "I013",
+        "execute_time": "2026-04-07 02:34:30.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 4
+  },
+  {
+    "conflict_type": "T3",
+    "description": "医嘱取消后24小时内仍有计费记录",
+    "severity": "high",
+    "patient_id": "P000067",
+    "visit_id": "V00006701",
+    "order_no": "O00000020",
+    "dept_code": "D003",
+    "doctor_code": "DOC019",
+    "charge_time": "2026-03-09 03:30:28",
+    "order_time": "2026-03-09 02:30:28",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000067",
+        "visit_id": "V00006701",
+        "order_no": "O00000020",
+        "item_code": "I019",
+        "item_name": "入院护理",
+        "charge_time": "2026-03-09 03:30:28.924461",
+        "dept_code": "D003",
+        "operator_code": "OP031",
+        "status": "normal",
+        "order_time": "2026-03-09 02:30:28.924461",
+        "doctor_code": "DOC019"
+      },
+      "order": {
+        "order_no": "O00000020",
+        "order_time": "2026-03-09 02:30:28.924461"
+      }
+    },
+    "dept_name": "儿科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 3
+  },
+  {
+    "conflict_type": "T3",
+    "description": "医嘱取消后24小时内仍有计费记录",
+    "severity": "high",
+    "patient_id": "P000084",
+    "visit_id": "V00008404",
+    "order_no": "O00000089",
+    "dept_code": "D003",
+    "doctor_code": "DOC016",
+    "charge_time": "2026-03-13 20:45:19",
+    "order_time": "2026-03-13 12:45:19",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000084",
+        "visit_id": "V00008404",
+        "order_no": "O00000089",
+        "item_code": "I016",
+        "item_name": "吸氧治疗",
+        "charge_time": "2026-03-13 20:45:19.924461",
+        "dept_code": "D003",
+        "operator_code": "OP038",
+        "status": "normal",
+        "order_time": "2026-03-13 12:45:19.924461",
+        "doctor_code": "DOC016"
+      },
+      "order": {
+        "order_no": "O00000089",
+        "order_time": "2026-03-13 12:45:19.924461"
+      }
+    },
+    "dept_name": "儿科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 20
+  },
+  {
+    "conflict_type": "T3",
+    "description": "医嘱取消后24小时内仍有计费记录",
+    "severity": "high",
+    "patient_id": "P000085",
+    "visit_id": "V00008502",
+    "order_no": "O00000007",
+    "dept_code": "D008",
+    "doctor_code": "DOC066",
+    "charge_time": "2026-03-17 17:29:44",
+    "order_time": "2026-03-17 14:29:44",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000085",
+        "visit_id": "V00008502",
+        "order_no": "O00000007",
+        "item_code": "I011",
+        "item_name": "肌肉注射",
+        "charge_time": "2026-03-17 17:29:44.924461",
+        "dept_code": "D008",
+        "operator_code": "OP006",
+        "status": "normal",
+        "order_time": "2026-03-17 14:29:44.924461",
+        "doctor_code": "DOC066"
+      },
+      "order": {
+        "order_no": "O00000007",
+        "order_time": "2026-03-17 14:29:44.924461"
+      }
+    },
+    "dept_name": "呼吸科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 17
+  },
+  {
+    "conflict_type": "T3",
+    "description": "医嘱取消后24小时内仍有计费记录",
+    "severity": "high",
+    "patient_id": "P000016",
+    "visit_id": "V00001601",
+    "order_no": "O00000034",
+    "dept_code": "D010",
+    "doctor_code": "DOC011",
+    "charge_time": "2026-03-18 20:37:41",
+    "order_time": "2026-03-18 07:37:41",
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000016",
+        "visit_id": "V00001601",
+        "order_no": "O00000034",
+        "item_code": "I019",
+        "item_name": "入院护理",
+        "charge_time": "2026-03-18 20:37:41.924461",
+        "dept_code": "D010",
+        "operator_code": "OP047",
+        "status": "normal",
+        "order_time": "2026-03-18 07:37:41.924461",
+        "doctor_code": "DOC011"
+      },
+      "order": {
+        "order_no": "O00000034",
+        "order_time": "2026-03-18 07:37:41.924461"
+      }
+    },
+    "dept_name": "ICU",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 20
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000003",
+    "visit_id": "V00000301",
+    "order_no": "O00000419",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-26 10:43:33",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000003",
+        "visit_id": "V00000301",
+        "order_no": "O00000419",
+        "item_code": "I013",
+        "item_name": "换药服务",
+        "charge_time": "2026-03-26 10:43:33.924461",
+        "dept_code": "D001",
+        "operator_code": "OP012",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-26 06:43:33.924461",
+        "_prev_patient_id": "P000003",
+        "_prev_visit_id": "V00000303",
+        "_prev_order_no": "O00000444",
+        "_prev_dept_code": "D001"
+      },
+      "first_charge": {
+        "patient_id": "P000003",
+        "visit_id": "V00000303",
+        "order_no": "O00000444",
+        "dept_code": "D001",
+        "charge_time": "2026-03-26 06:43:33.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 10
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000003",
+    "visit_id": "V00000302",
+    "order_no": "O00000351",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-11 18:16:48",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000003",
+        "visit_id": "V00000302",
+        "order_no": "O00000351",
+        "item_code": "I019",
+        "item_name": "入院护理",
+        "charge_time": "2026-03-11 18:16:48.924461",
+        "dept_code": "D004",
+        "operator_code": "OP030",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-11 02:16:48.924461",
+        "_prev_patient_id": "P000003",
+        "_prev_visit_id": "V00000304",
+        "_prev_order_no": "O00000291",
+        "_prev_dept_code": "D003"
+      },
+      "first_charge": {
+        "patient_id": "P000003",
+        "visit_id": "V00000304",
+        "order_no": "O00000291",
+        "dept_code": "D003",
+        "charge_time": "2026-03-11 02:16:48.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 18
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000004",
+    "visit_id": "V00000405",
+    "order_no": "O00000057",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-18 14:29:59",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000004",
+        "visit_id": "V00000405",
+        "order_no": "O00000057",
+        "item_code": "I017",
+        "item_name": "血糖监测",
+        "charge_time": "2026-03-18 14:29:59.924461",
+        "dept_code": "D001",
+        "operator_code": "OP032",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-17 19:29:59.924461",
+        "_prev_patient_id": "P000004",
+        "_prev_visit_id": "V00000404",
+        "_prev_order_no": "O00000421",
+        "_prev_dept_code": "D009"
+      },
+      "first_charge": {
+        "patient_id": "P000004",
+        "visit_id": "V00000404",
+        "order_no": "O00000421",
+        "dept_code": "D009",
+        "charge_time": "2026-03-17 19:29:59.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 14
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000007",
+    "visit_id": "V00000704",
+    "order_no": "O00000045",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 20:34:20",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000007",
+        "visit_id": "V00000704",
+        "order_no": "O00000045",
+        "item_code": "I003",
+        "item_name": "生化全套",
+        "charge_time": "2026-03-12 20:34:20.924461",
+        "dept_code": "D002",
+        "operator_code": "OP047",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-12 19:34:20.924461",
+        "_prev_patient_id": "P000007",
+        "_prev_visit_id": "V00000705",
+        "_prev_order_no": "O00000125",
+        "_prev_dept_code": "D009"
+      },
+      "first_charge": {
+        "patient_id": "P000007",
+        "visit_id": "V00000705",
+        "order_no": "O00000125",
+        "dept_code": "D009",
+        "charge_time": "2026-03-12 19:34:20.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 20
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000011",
+    "visit_id": "V00001105",
+    "order_no": "O00000478",
+    "dept_code": "D007",
+    "doctor_code": null,
+    "charge_time": "2026-03-21 12:07:08",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000011",
+        "visit_id": "V00001105",
+        "order_no": "O00000478",
+        "item_code": "I014",
+        "item_name": "留置针护理",
+        "charge_time": "2026-03-21 12:07:08.924461",
+        "dept_code": "D007",
+        "operator_code": "OP039",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-21 05:07:08.924461",
+        "_prev_patient_id": "P000011",
+        "_prev_visit_id": "V00001101",
+        "_prev_order_no": "O00000026",
+        "_prev_dept_code": "D007"
+      },
+      "first_charge": {
+        "patient_id": "P000011",
+        "visit_id": "V00001101",
+        "order_no": "O00000026",
+        "dept_code": "D007",
+        "charge_time": "2026-03-21 05:07:08.924461"
+      }
+    },
+    "dept_name": "心内科",
+    "shift": "白班",
+    "is_weekend": "周末",
+    "charge_hour": 12
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000040",
+    "visit_id": "V00004002",
+    "order_no": "O00000486",
+    "dept_code": "D003",
+    "doctor_code": null,
+    "charge_time": "2026-03-21 16:38:55",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000040",
+        "visit_id": "V00004002",
+        "order_no": "O00000486",
+        "item_code": "I002",
+        "item_name": "尿常规检查",
+        "charge_time": "2026-03-21 16:38:55.924461",
+        "dept_code": "D003",
+        "operator_code": "OP006",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-21 12:38:55.924461",
+        "_prev_patient_id": "P000040",
+        "_prev_visit_id": "V00004004",
+        "_prev_order_no": "O00000450",
+        "_prev_dept_code": "D007"
+      },
+      "first_charge": {
+        "patient_id": "P000040",
+        "visit_id": "V00004004",
+        "order_no": "O00000450",
+        "dept_code": "D007",
+        "charge_time": "2026-03-21 12:38:55.924461"
+      }
+    },
+    "dept_name": "儿科",
+    "shift": "白班",
+    "is_weekend": "周末",
+    "charge_hour": 16
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000057",
+    "visit_id": "V00005703",
+    "order_no": "O00000243",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-04-02 17:34:01",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000057",
+        "visit_id": "V00005703",
+        "order_no": "O00000243",
+        "item_code": "I014",
+        "item_name": "留置针护理",
+        "charge_time": "2026-04-02 17:34:01.924461",
+        "dept_code": "D002",
+        "operator_code": "OP043",
+        "status": "normal",
+        "_prev_charge_time": "2026-04-02 02:34:01.924461",
+        "_prev_patient_id": "P000057",
+        "_prev_visit_id": "V00005704",
+        "_prev_order_no": "O00000262",
+        "_prev_dept_code": "D005"
+      },
+      "first_charge": {
+        "patient_id": "P000057",
+        "visit_id": "V00005704",
+        "order_no": "O00000262",
+        "dept_code": "D005",
+        "charge_time": "2026-04-02 02:34:01.924461"
+      }
+    },
+    "dept_name": "外科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 17
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000080",
+    "visit_id": "V00008003",
+    "order_no": "O00000258",
+    "dept_code": "D004",
+    "doctor_code": null,
+    "charge_time": "2026-03-17 12:29:30",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000080",
+        "visit_id": "V00008003",
+        "order_no": "O00000258",
+        "item_code": "I018",
+        "item_name": "血压监测",
+        "charge_time": "2026-03-17 12:29:30.924461",
+        "dept_code": "D004",
+        "operator_code": "OP002",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-17 09:29:30.924461",
+        "_prev_patient_id": "P000080",
+        "_prev_visit_id": "V00008005",
+        "_prev_order_no": "O00000071",
+        "_prev_dept_code": "D005"
+      },
+      "first_charge": {
+        "patient_id": "P000080",
+        "visit_id": "V00008005",
+        "order_no": "O00000071",
+        "dept_code": "D005",
+        "charge_time": "2026-03-17 09:29:30.924461"
+      }
+    },
+    "dept_name": "妇产科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 12
+  },
+  {
+    "conflict_type": "T4",
+    "description": "同一患者同一项目24小时内重复计费",
+    "severity": "medium",
+    "patient_id": "P000092",
+    "visit_id": "V00009204",
+    "order_no": "O00000352",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-14 23:37:30",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000092",
+        "visit_id": "V00009204",
+        "order_no": "O00000352",
+        "item_code": "I001",
+        "item_name": "血常规检查",
+        "charge_time": "2026-03-14 23:37:30.924461",
+        "dept_code": "D001",
+        "operator_code": "OP023",
+        "status": "normal",
+        "_prev_charge_time": "2026-03-14 18:37:30.924461",
+        "_prev_patient_id": "P000092",
+        "_prev_visit_id": "V00009201",
+        "_prev_order_no": "O00000086",
+        "_prev_dept_code": "D004"
+      },
+      "first_charge": {
+        "patient_id": "P000092",
+        "visit_id": "V00009201",
+        "order_no": "O00000086",
+        "dept_code": "D004",
+        "charge_time": "2026-03-14 18:37:30.924461"
+      }
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 23
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000076",
+    "visit_id": "V00007603",
+    "order_no": "O00000071",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-07 08:13:18",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000076",
+        "visit_id": "V00007603",
+        "order_no": "O00000071",
+        "item_code_charge": "C009",
+        "item_name": "治疗费-清创",
+        "charge_time": "2026-03-07 08:13:18.924461",
+        "dept_code": "D005",
+        "operator_code": "OP033",
+        "status": "normal",
+        "item_code_order": "I005"
+      },
+      "order_item_code": "I005",
+      "charge_item_code": "C009"
+    },
+    "dept_name": "骨科",
+    "shift": "白班",
+    "is_weekend": "周末",
+    "charge_hour": 8
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000059",
+    "visit_id": "V00005901",
+    "order_no": "O00000038",
+    "dept_code": "D003",
+    "doctor_code": null,
+    "charge_time": "2026-03-09 14:45:22",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000059",
+        "visit_id": "V00005901",
+        "order_no": "O00000038",
+        "item_code_charge": "I010",
+        "item_name": "输液治疗",
+        "charge_time": "2026-03-09 14:45:22.924461",
+        "dept_code": "D003",
+        "operator_code": "OP006",
+        "status": "normal",
+        "item_code_order": "I011"
+      },
+      "order_item_code": "I011",
+      "charge_item_code": "I010"
+    },
+    "dept_name": "儿科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 14
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000042",
+    "visit_id": "V00004202",
+    "order_no": "O00000039",
+    "dept_code": "D006",
+    "doctor_code": null,
+    "charge_time": "2026-03-10 04:52:18",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000042",
+        "visit_id": "V00004202",
+        "order_no": "O00000039",
+        "item_code_charge": "I015",
+        "item_name": "心电监护",
+        "charge_time": "2026-03-10 04:52:18.924461",
+        "dept_code": "D006",
+        "operator_code": "OP027",
+        "status": "normal",
+        "item_code_order": "I013"
+      },
+      "order_item_code": "I013",
+      "charge_item_code": "I015"
+    },
+    "dept_name": "神经科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 4
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000007",
+    "visit_id": "V00000704",
+    "order_no": "O00000045",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-12 20:34:20",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000007",
+        "visit_id": "V00000704",
+        "order_no": "O00000045",
+        "item_code_charge": "I003",
+        "item_name": "生化全套",
+        "charge_time": "2026-03-12 20:34:20.924461",
+        "dept_code": "D002",
+        "operator_code": "OP047",
+        "status": "normal",
+        "item_code_order": "I012"
+      },
+      "order_item_code": "I012",
+      "charge_item_code": "I003"
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 20
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000092",
+    "visit_id": "V00009205",
+    "order_no": "O00000093",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-13 21:43:26",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000092",
+        "visit_id": "V00009205",
+        "order_no": "O00000093",
+        "item_code_charge": "C004",
+        "item_name": "护理费-一级护理",
+        "charge_time": "2026-03-13 21:43:26.924461",
+        "dept_code": "D002",
+        "operator_code": "OP019",
+        "status": "normal",
+        "item_code_order": "I012"
+      },
+      "order_item_code": "I012",
+      "charge_item_code": "C004"
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 21
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000001",
+    "visit_id": "V00000104",
+    "order_no": "O00000025",
+    "dept_code": "D009",
+    "doctor_code": null,
+    "charge_time": "2026-03-14 09:57:32",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000001",
+        "visit_id": "V00000104",
+        "order_no": "O00000025",
+        "item_code_charge": "I007",
+        "item_name": "腹部B超",
+        "charge_time": "2026-03-14 09:57:32.924461",
+        "dept_code": "D009",
+        "operator_code": "OP013",
+        "status": "normal",
+        "item_code_order": "I016"
+      },
+      "order_item_code": "I016",
+      "charge_item_code": "I007"
+    },
+    "dept_name": "消化科",
+    "shift": "白班",
+    "is_weekend": "周末",
+    "charge_hour": 9
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000006",
+    "visit_id": "V00000601",
+    "order_no": "O00000054",
+    "dept_code": "D007",
+    "doctor_code": null,
+    "charge_time": "2026-03-16 18:38:44",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000006",
+        "visit_id": "V00000601",
+        "order_no": "O00000054",
+        "item_code_charge": "C001",
+        "item_name": "材料费-留置针",
+        "charge_time": "2026-03-16 18:38:44.924461",
+        "dept_code": "D007",
+        "operator_code": "OP038",
+        "status": "normal",
+        "item_code_order": "I014"
+      },
+      "order_item_code": "I014",
+      "charge_item_code": "C001"
+    },
+    "dept_name": "心内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 18
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000080",
+    "visit_id": "V00008005",
+    "order_no": "O00000071",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-17 09:29:30",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000080",
+        "visit_id": "V00008005",
+        "order_no": "O00000071",
+        "item_code_charge": "I018",
+        "item_name": "血压监测",
+        "charge_time": "2026-03-17 09:29:30.924461",
+        "dept_code": "D005",
+        "operator_code": "OP035",
+        "status": "normal",
+        "item_code_order": "I005"
+      },
+      "order_item_code": "I005",
+      "charge_item_code": "I018"
+    },
+    "dept_name": "骨科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 9
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000064",
+    "visit_id": "V00006404",
+    "order_no": "O00000014",
+    "dept_code": "D010",
+    "doctor_code": null,
+    "charge_time": "2026-03-17 23:11:01",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000064",
+        "visit_id": "V00006404",
+        "order_no": "O00000014",
+        "item_code_charge": "C006",
+        "item_name": "床位费-普通病房",
+        "charge_time": "2026-03-17 23:11:01.924461",
+        "dept_code": "D010",
+        "operator_code": "OP021",
+        "status": "normal",
+        "item_code_order": "I016"
+      },
+      "order_item_code": "I016",
+      "charge_item_code": "C006"
+    },
+    "dept_name": "ICU",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 23
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000004",
+    "visit_id": "V00000405",
+    "order_no": "O00000057",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-18 14:29:59",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000004",
+        "visit_id": "V00000405",
+        "order_no": "O00000057",
+        "item_code_charge": "I017",
+        "item_name": "血糖监测",
+        "charge_time": "2026-03-18 14:29:59.924461",
+        "dept_code": "D001",
+        "operator_code": "OP032",
+        "status": "normal",
+        "item_code_order": "I019"
+      },
+      "order_item_code": "I019",
+      "charge_item_code": "I017"
+    },
+    "dept_name": "内科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 14
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000084",
+    "visit_id": "V00008405",
+    "order_no": "O00000036",
+    "dept_code": "D007",
+    "doctor_code": null,
+    "charge_time": "2026-03-18 15:12:44",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000084",
+        "visit_id": "V00008405",
+        "order_no": "O00000036",
+        "item_code_charge": "C010",
+        "item_name": "化验费-快速诊断",
+        "charge_time": "2026-03-18 15:12:44.924461",
+        "dept_code": "D007",
+        "operator_code": "OP011",
+        "status": "normal",
+        "item_code_order": "I004"
+      },
+      "order_item_code": "I004",
+      "charge_item_code": "C010"
+    },
+    "dept_name": "心内科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 15
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000093",
+    "visit_id": "V00009302",
+    "order_no": "O00000049",
+    "dept_code": "D005",
+    "doctor_code": null,
+    "charge_time": "2026-03-19 11:39:19",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000093",
+        "visit_id": "V00009302",
+        "order_no": "O00000049",
+        "item_code_charge": "I010",
+        "item_name": "输液治疗",
+        "charge_time": "2026-03-19 11:39:19.924461",
+        "dept_code": "D005",
+        "operator_code": "OP032",
+        "status": "normal",
+        "item_code_order": "I013"
+      },
+      "order_item_code": "I013",
+      "charge_item_code": "I010"
+    },
+    "dept_name": "骨科",
+    "shift": "白班",
+    "is_weekend": "工作日",
+    "charge_hour": 11
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000011",
+    "visit_id": "V00001101",
+    "order_no": "O00000026",
+    "dept_code": "D007",
+    "doctor_code": null,
+    "charge_time": "2026-03-21 05:07:08",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000011",
+        "visit_id": "V00001101",
+        "order_no": "O00000026",
+        "item_code_charge": "I014",
+        "item_name": "留置针护理",
+        "charge_time": "2026-03-21 05:07:08.924461",
+        "dept_code": "D007",
+        "operator_code": "OP037",
+        "status": "normal",
+        "item_code_order": "I006"
+      },
+      "order_item_code": "I006",
+      "charge_item_code": "I014"
+    },
+    "dept_name": "心内科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 5
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000046",
+    "visit_id": "V00004604",
+    "order_no": "O00000024",
+    "dept_code": "D002",
+    "doctor_code": null,
+    "charge_time": "2026-03-22 18:41:23",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000046",
+        "visit_id": "V00004604",
+        "order_no": "O00000024",
+        "item_code_charge": "I014",
+        "item_name": "留置针护理",
+        "charge_time": "2026-03-22 18:41:23.924461",
+        "dept_code": "D002",
+        "operator_code": "OP043",
+        "status": "normal",
+        "item_code_order": "I009"
+      },
+      "order_item_code": "I009",
+      "charge_item_code": "I014"
+    },
+    "dept_name": "外科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 18
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000009",
+    "visit_id": "V00000904",
+    "order_no": "O00000011",
+    "dept_code": "D003",
+    "doctor_code": null,
+    "charge_time": "2026-03-26 01:07:33",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000009",
+        "visit_id": "V00000904",
+        "order_no": "O00000011",
+        "item_code_charge": "C004",
+        "item_name": "护理费-一级护理",
+        "charge_time": "2026-03-26 01:07:33.924461",
+        "dept_code": "D003",
+        "operator_code": "OP021",
+        "status": "normal",
+        "item_code_order": "I007"
+      },
+      "order_item_code": "I007",
+      "charge_item_code": "C004"
+    },
+    "dept_name": "儿科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 1
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000082",
+    "visit_id": "V00008204",
+    "order_no": "O00000023",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-29 06:06:04",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000082",
+        "visit_id": "V00008204",
+        "order_no": "O00000023",
+        "item_code_charge": "C001",
+        "item_name": "材料费-留置针",
+        "charge_time": "2026-03-29 06:06:04.924461",
+        "dept_code": "D001",
+        "operator_code": "OP048",
+        "status": "normal",
+        "item_code_order": "I003"
+      },
+      "order_item_code": "I003",
+      "charge_item_code": "C001"
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "周末",
+    "charge_hour": 6
+  },
+  {
+    "conflict_type": "T5",
+    "description": "计费项目与医嘱项目不一致",
+    "severity": "medium",
+    "patient_id": "P000005",
+    "visit_id": "V00000504",
+    "order_no": "O00000091",
+    "dept_code": "D001",
+    "doctor_code": null,
+    "charge_time": "2026-03-30 00:53:40",
+    "order_time": null,
+    "execute_time": null,
+    "related_records": {
+      "charge": {
+        "patient_id": "P000005",
+        "visit_id": "V00000504",
+        "order_no": "O00000091",
+        "item_code_charge": "C003",
+        "item_name": "材料费-输液器",
+        "charge_time": "2026-03-30 00:53:40.924461",
+        "dept_code": "D001",
+        "operator_code": "OP049",
+        "status": "normal",
+        "item_code_order": "I003"
+      },
+      "order_item_code": "I003",
+      "charge_item_code": "C003"
+    },
+    "dept_name": "内科",
+    "shift": "夜班",
+    "is_weekend": "工作日",
+    "charge_hour": 0
+  }
+]

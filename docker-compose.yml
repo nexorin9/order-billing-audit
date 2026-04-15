@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  audit:
+    build: .
+    container_name: order-billing-audit
+    ports:
+      - "5000:5000"
+    volumes:
+      # 挂载数据目录，用于持久化 CSV 数据和数据库
+      - ./data:/app/data
+      # 挂载日志目录
+      - ./logs:/app/logs
+      # 挂载输出目录，用于导出报告
+      - ./output:/app/output
+      # 挂载配置文件（可选）
+      # - ./config.yaml:/app/config.yaml
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:5000/api/info', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

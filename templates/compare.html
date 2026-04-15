@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>历史对比 - 医嘱计费时空矛盾检测器</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <style>
+        .compare-section {
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .compare-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        .run-selector {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .run-select-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .run-select-group label {
+            font-size: 13px;
+            color: #666;
+        }
+        .run-select {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            min-width: 200px;
+        }
+        .btn-compare {
+            margin-top: 20px;
+        }
+        .summary-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        .summary-card {
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .summary-card.new {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border: 1px solid #4caf50;
+        }
+        .summary-card.resolved {
+            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+            border: 1px solid #ff9800;
+        }
+        .summary-card.unchanged {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border: 1px solid #2196f3;
+        }
+        .summary-card .value {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .summary-card.new .value { color: #2e7d32; }
+        .summary-card.resolved .value { color: #e65100; }
+        .summary-card.unchanged .value { color: #1565c0; }
+        .summary-card .label {
+            font-size: 14px;
+            color: #666;
+        }
+        .comparison-tabs {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 16px;
+            border-bottom: 2px solid #eee;
+        }
+        .comparison-tab {
+            padding: 10px 20px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 14px;
+            color: #666;
+            border-bottom: 2px solid transparent;
+            margin-bottom: -2px;
+            transition: all 0.2s;
+        }
+        .comparison-tab:hover {
+            color: #1976d2;
+        }
+        .comparison-tab.active {
+            color: #1976d2;
+            border-bottom-color: #1976d2;
+            font-weight: 600;
+        }
+        .tab-panel {
+            display: none;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+        .conflict-row-new {
+            background-color: #e8f5e9 !important;
+        }
+        .conflict-row-resolved {
+            background-color: #fff3e0 !important;
+        }
+        .conflict-row-unchanged {
+            background-color: #e3f2fd !important;
+        }
+        .badge-new {
+            display: inline-block;
+            padding: 2px 8px;
+            background: #4caf50;
+            color: #fff;
+            border-radius: 10px;
+            font-size: 11px;
+            margin-left: 6px;
+        }
+        .badge-resolved {
+            display: inline-block;
+            padding: 2px 8px;
+            background: #ff9800;
+            color: #fff;
+            border-radius: 10px;
+            font-size: 11px;
+            margin-left: 6px;
+        }
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #999;
+        }
+        .empty-state .icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+        .history-list {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .history-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .history-item:hover {
+            background: #f5f5f5;
+        }
+        .history-item.selected {
+            background: #e3f2fd;
+            border-left: 3px solid #1976d2;
+        }
+        .history-item .run-info {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .history-item .run-time {
+            font-size: 14px;
+            color: #333;
+        }
+        .history-item .run-stats {
+            font-size: 12px;
+            color: #666;
+        }
+        .history-item .run-count {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1976d2;
+        }
+        .run-info-header {
+            display: flex;
+            gap: 40px;
+            padding: 16px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-bottom: 16px;
+        }
+        .run-info-block {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .run-info-block .label {
+            font-size: 12px;
+            color: #666;
+        }
+        .run-info-block .value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+        }
+        .vs-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #1976d2;
+            color: #fff;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 加载覆盖层 -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="spinner"></div>
+        <div class="loading-overlay-text">加载中，请稍候...</div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">医嘱计费时空矛盾检测器</h1>
+            <nav class="nav">
+                <a href="/" class="nav-item">首页</a>
+                <a href="/report" class="nav-item">报告</a>
+                <a href="/compare" class="nav-item active">历史对比</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- 选择检测记录 -->
+            <section class="compare-section">
+                <h2 class="compare-title">选择要对比的检测记录</h2>
+                <div class="run-selector">
+                    <div class="run-select-group">
+                        <label>基线检测（较早）</label>
+                        <select class="run-select" id="run1-select">
+                            <option value="">-- 选择检测记录 --</option>
+                        </select>
+                    </div>
+                    <div class="vs-badge">VS</div>
+                    <div class="run-select-group">
+                        <label>当前检测（较新）</label>
+                        <select class="run-select" id="run2-select">
+                            <option value="">-- 选择检测记录 --</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-compare" id="btn-compare" disabled>
+                    <span class="btn-icon">&#8644;</span>
+                    开始对比
+                </button>
+            </section>
+
+            <!-- 对比结果 -->
+            <section class="compare-section" id="comparison-result" style="display: none;">
+                <!-- 检测记录概览 -->
+                <div class="run-info-header" id="run-info-header">
+                    <!-- 动态填充 -->
+                </div>
+
+                <!-- 汇总统计 -->
+                <div class="summary-cards">
+                    <div class="summary-card new">
+                        <div class="value" id="summary-new">0</div>
+                        <div class="label">新发现矛盾</div>
+                    </div>
+                    <div class="summary-card resolved">
+                        <div class="value" id="summary-resolved">0</div>
+                        <div class="label">已解决矛盾</div>
+                    </div>
+                    <div class="summary-card unchanged">
+                        <div class="value" id="summary-unchanged">0</div>
+                        <div class="label">持续存在</div>
+                    </div>
+                </div>
+
+                <!-- Tab切换 -->
+                <div class="comparison-tabs">
+                    <button class="comparison-tab active" data-tab="new">新发现矛盾</button>
+                    <button class="comparison-tab" data-tab="resolved">已解决矛盾</button>
+                    <button class="comparison-tab" data-tab="unchanged">持续存在</button>
+                </div>
+
+                <!-- 新发现矛盾 -->
+                <div class="tab-panel active" id="tab-new">
+                    <div class="ledger-wrapper">
+                        <table class="ledger-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>类型</th>
+                                    <th>描述</th>
+                                    <th>等级</th>
+                                    <th>患者ID</th>
+                                    <th>科室</th>
+                                    <th>计费时间</th>
+                                </tr>
+                            </thead>
+                            <tbody id="new-tbody">
+                                <tr class="empty-row">
+                                    <td colspan="7" class="empty-message">暂无数据</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 已解决矛盾 -->
+                <div class="tab-panel" id="tab-resolved">
+                    <div class="ledger-wrapper">
+                        <table class="ledger-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>类型</th>
+                                    <th>描述</th>
+                                    <th>等级</th>
+                                    <th>患者ID</th>
+                                    <th>科室</th>
+                                    <th>计费时间</th>
+                                </tr>
+                            </thead>
+                            <tbody id="resolved-tbody">
+                                <tr class="empty-row">
+                                    <td colspan="7" class="empty-message">暂无数据</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 持续存在 -->
+                <div class="tab-panel" id="tab-unchanged">
+                    <div class="ledger-wrapper">
+                        <table class="ledger-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>类型</th>
+                                    <th>描述</th>
+                                    <th>等级</th>
+                                    <th>患者ID</th>
+                                    <th>科室</th>
+                                    <th>计费时间</th>
+                                </tr>
+                            </thead>
+                            <tbody id="unchanged-tbody">
+                                <tr class="empty-row">
+                                    <td colspan="7" class="empty-message">暂无数据</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 无历史记录提示 -->
+            <section class="compare-section" id="empty-state-section">
+                <div class="empty-state">
+                    <div class="icon">&#128203;</div>
+                    <h3>暂无历史检测记录</h3>
+                    <p>请先在首页运行检测并保存结果后，再使用对比功能</p>
+                    <a href="/" class="btn btn-primary" style="margin-top: 16px;">前往首页检测</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>医嘱计费时空矛盾检测器 &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+    <script>
+        // 对比页面状态
+        const compareState = {
+            runs: [],
+            selectedRun1: null,
+            selectedRun2: null,
+            comparisonResult: null
+        };
+
+        // 加载历史记录
+        async function loadHistory() {
+            try {
+                showLoading();
+                const res = await apiGet('/history', { limit: 50 });
+
+                if (res.success && res.runs && res.runs.length > 0) {
+                    compareState.runs = res.runs;
+                    populateRunSelects();
+                    document.getElementById('empty-state-section').style.display = 'none';
+                } else {
+                    document.getElementById('empty-state-section').style.display = 'block';
+                }
+            } catch (e) {
+                console.error('加载历史记录失败:', e);
+                document.getElementById('empty-state-section').style.display = 'block';
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // 填充选择框
+        function populateRunSelects() {
+            const select1 = document.getElementById('run1-select');
+            const select2 = document.getElementById('run2-select');
+
+            // 清空现有选项
+            select1.innerHTML = '<option value="">-- 选择检测记录 --</option>';
+            select2.innerHTML = '<option value="">-- 选择检测记录 --</option>';
+
+            compareState.runs.forEach((run, idx) => {
+                const option1 = document.createElement('option');
+                option1.value = run.id;
+                option1.textContent = `${run.run_time} (${run.total_conflicts} 条矛盾)`;
+                select1.appendChild(option1);
+
+                const option2 = document.createElement('option');
+                option2.value = run.id;
+                option2.textContent = `${run.run_time} (${run.total_conflicts} 条矛盾)`;
+                select2.appendChild(option2);
+            });
+
+            // 如果有至少两条记录，自动选择最早和最新的
+            if (compareState.runs.length >= 2) {
+                const sorted = [...compareState.runs].sort((a, b) =>
+                    new Date(a.run_time) - new Date(b.run_time)
+                );
+                select1.value = sorted[0].id;
+                select2.value = sorted[sorted.length - 1].id;
+                compareState.selectedRun1 = sorted[0];
+                compareState.selectedRun2 = sorted[sorted.length - 1];
+                updateCompareButton();
+            }
+        }
+
+        // 更新对比按钮状态
+        function updateCompareButton() {
+            const btn = document.getElementById('btn-compare');
+            const select1 = document.getElementById('run1-select');
+            const select2 = document.getElementById('run2-select');
+
+            const run1 = select1.value;
+            const run2 = select2.value;
+
+            btn.disabled = !run1 || !run2 || run1 === run2;
+
+            // 更新选中的记录对象
+            if (run1) {
+                compareState.selectedRun1 = compareState.runs.find(r => r.id == run1);
+            }
+            if (run2) {
+                compareState.selectedRun2 = compareState.runs.find(r => r.id == run2);
+            }
+        }
+
+        // 执行对比
+        async function runComparison() {
+            const select1 = document.getElementById('run1-select');
+            const select2 = document.getElementById('run2-select');
+
+            const runId1 = select1.value;
+            const runId2 = select2.value;
+
+            if (!runId1 || !runId2) {
+                alert('请选择两次检测记录');
+                return;
+            }
+
+            try {
+                showLoading();
+                const res = await apiGet('/compare', { run_id1: runId1, run_id2: runId2 });
+
+                if (res.success) {
+                    compareState.comparisonResult = res;
+                    renderComparisonResult();
+                } else {
+                    alert('对比失败: ' + res.error);
+                }
+            } catch (e) {
+                console.error('对比失败:', e);
+                alert('对比失败: ' + e.message);
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // 渲染对比结果
+        function renderComparisonResult() {
+            const result = compareState.comparisonResult;
+            if (!result) return;
+
+            document.getElementById('comparison-result').style.display = 'block';
+
+            // 渲染汇总统计
+            document.getElementById('summary-new').textContent = result.summary.new_count;
+            document.getElementById('summary-resolved').textContent = result.summary.resolved_count;
+            document.getElementById('summary-unchanged').textContent = result.summary.unchanged_count;
+
+            // 渲染检测记录概览
+            renderRunInfoHeader(result.run1, result.run2);
+
+            // 渲染各表格
+            renderConflictTable('new-tbody', result.new_conflicts, 'new');
+            renderConflictTable('resolved-tbody', result.resolved_conflicts, 'resolved');
+            renderConflictTable('unchanged-tbody', result.unchanged_conflicts, 'unchanged');
+        }
+
+        // 渲染记录概览头部
+        function renderRunInfoHeader(run1, run2) {
+            const container = document.getElementById('run-info-header');
+            container.innerHTML = `
+                <div class="run-info-block">
+                    <span class="label">基线检测</span>
+                    <span class="value">${run1.run_time}</span>
+                    <span class="label">矛盾总数: ${run1.total_conflicts}</span>
+                </div>
+                <div class="run-info-block">
+                    <span class="label">T1/T2/T3/T4/T5</span>
+                    <span class="value">${run1.t1_count} / ${run1.t2_count} / ${run1.t3_count} / ${run1.t4_count} / ${run1.t5_count}</span>
+                </div>
+                <div class="vs-badge">→</div>
+                <div class="run-info-block">
+                    <span class="label">当前检测</span>
+                    <span class="value">${run2.run_time}</span>
+                    <span class="label">矛盾总数: ${run2.total_conflicts}</span>
+                </div>
+                <div class="run-info-block">
+                    <span class="label">T1/T2/T3/T4/T5</span>
+                    <span class="value">${run2.t1_count} / ${run2.t2_count} / ${run2.t3_count} / ${run2.t4_count} / ${run2.t5_count}</span>
+                </div>
+            `;
+        }
+
+        // 渲染矛盾表格
+        function renderConflictTable(tbodyId, conflicts, type) {
+            const tbody = document.getElementById(tbodyId);
+            if (!tbody) return;
+
+            if (!conflicts || conflicts.length === 0) {
+                tbody.innerHTML = `<tr class="empty-row"><td colspan="7" class="empty-message">暂无数据</td></tr>`;
+                return;
+            }
+
+            const rowClass = `conflict-row-${type}`;
+            tbody.innerHTML = conflicts.map((item, idx) => `
+                <tr class="${rowClass}">
+                    <td>${idx + 1}</td>
+                    <td><span class="type-badge ${item.conflict_type}">${item.conflict_type}</span></td>
+                    <td>${item.description || ''}</td>
+                    <td class="severity-${item.severity}">${item.severity === 'high' ? '高危' : item.severity === 'medium' ? '中危' : '低危'}</td>
+                    <td>${item.patient_id || ''}</td>
+                    <td>${item.dept_name || item.dept_code || ''}</td>
+                    <td>${formatTime(item.charge_time)}</td>
+                </tr>
+            `).join('');
+        }
+
+        // 格式化时间
+        function formatTime(dt) {
+            if (!dt) return '-';
+            if (typeof dt === 'string') {
+                return dt.slice(0, 19).replace('T', ' ');
+            }
+            return String(dt).slice(0, 19);
+        }
+
+        // 初始化页面
+        function initComparePage() {
+            // 加载历史记录
+            loadHistory();
+
+            // 绑定选择事件
+            document.getElementById('run1-select').addEventListener('change', updateCompareButton);
+            document.getElementById('run2-select').addEventListener('change', updateCompareButton);
+
+            // 绑定对比按钮
+            document.getElementById('btn-compare').addEventListener('click', runComparison);
+
+            // 绑定Tab切换
+            document.querySelectorAll('.comparison-tab').forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const tabName = tab.dataset.tab;
+
+                    // 更新Tab样式
+                    document.querySelectorAll('.comparison-tab').forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    // 更新面板显示
+                    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+                    document.getElementById(`tab-${tabName}`).classList.add('active');
+                });
+            });
+        }
+
+        // 页面加载完成后初始化
+        document.addEventListener('DOMContentLoaded', initComparePage);
+    </script>
+</body>
+</html>
